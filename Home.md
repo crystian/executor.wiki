@@ -21,3 +21,20 @@ Conceptos que se mencionaran en la documentación:
 * **Interpolar:** Reemplazar por valores de variables
 
 [ prev ][ [next](1-why) ]
+
+## Table of content
+
+- [Why?](#why-)
+- [Installation](#installation)
+- [Configuration](#configuration)
+  * [sources](#sources)
+  * [configuration](#configuration)
+    + [options](#options)
+    + [data](#data)
+      - [predefined (def)](#predefined--def-)
+      - [environments (env)](#environments--env-)
+      - [package.json (pkg)](#packagejson--pkg-)
+      - [templates](#templates)
+      - [shortcuts](#shortcuts)
+- [Bonus track](#bonus-track)
+- [contributing](#contributing)
