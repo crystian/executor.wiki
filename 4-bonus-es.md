@@ -64,4 +64,4 @@ Este es un caso completo y complejo:
 }
 ```
 
-[ [prev](3-configuration) ][ [next](5-contributing) ]
+[ [prev](3-configuration-es) ][ [next](5-contributing-es) ]

@@ -19,4 +19,4 @@ Luego de bajar el repo, instalar "devDependecies".
 
 ![](imgs/coverage.jpg)
 
-[ [prev](4-bonus) ][ next ]
+[ [prev](4-bonus-es) ][ next ]

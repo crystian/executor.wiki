@@ -40,4 +40,4 @@ Conceptos que se mencionaran en la documentación:
 - [contributing](5-contributing)
 
 
-[ prev ][ [next](1-why) ]
+[ prev ][ [next](1-why-es) ]

@@ -221,4 +221,4 @@ Ejemplo: `e mochaShortcut --watch`
 * En el caso de no encontrar alguna key en las diferentes fuentes, terminara la ejecución con un error (exit code 1).
 * Tener en cuenta el orden, en el cual también se pueden ir sobre-escribiendo las fuentes.
 
-[ [prev](2-installation) ][ [next](4-bonus) ]
+[ [prev](2-installation-es) ][ [next](4-bonus-es) ]
