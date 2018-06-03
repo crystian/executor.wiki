@@ -20,4 +20,4 @@ Conceptos que se mencionaran en la documentación:
 * **Template:** Generalmente un texto con partes estáticas y otras dinámicas que se reemplazaran en tiempo de ejecución.
 * **Interpolar:** Reemplazar por valores de variables
 
-[prev][[next](1-why.md)]
+[ prev ][ [next](1-why) ]
