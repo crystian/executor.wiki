@@ -1,6 +1,6 @@
 # Installation
 
-[ [english] ] [ [spanish](#) ]
+[ english ] [ [spanish](2-installation-es) ]
 
 ### Requirements
 

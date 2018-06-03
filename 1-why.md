@@ -1,6 +1,6 @@
 # Why?
 
-[ [english] ] [ [spanish](#) ]
+[ english ] [ [spanish](1-why-es) ]
 
 ## Typical scenario
 

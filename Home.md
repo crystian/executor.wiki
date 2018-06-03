@@ -1,6 +1,6 @@
 # eXecutor
 
-[ [english] ] [ [spanish](#) ] 
+[ english ] [ [spanish](Home-es) ] 
 
 ## Extended version
 

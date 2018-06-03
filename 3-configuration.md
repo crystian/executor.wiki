@@ -1,6 +1,6 @@
 # Configuration
 
-[ [english] ] [ [spanish](#) ]
+[ english ] [ [spanish](3-configuration-es) ]
 
 ## sources
 
