@@ -1,6 +1,6 @@
 # eXecutor
 
-[ [english](#) ] [ [spanish](#) ] 
+[ [english] ] [ [spanish](#) ] 
 
 ## Extended version
 
@@ -26,18 +26,18 @@ Conceptos que se mencionaran en la documentación:
 
 - [Why?](1-why#why)
 - [Installation](2-installation#installation)
-- [Configuration](#configuration)
-  * [sources](#sources)
-  * [configuration](#configuration)
-    + [options](#options)
-    + [data](#data)
-      - [predefined (def)](#predefined--def-)
-      - [environments (env)](#environments--env-)
-      - [package.json (pkg)](#packagejson--pkg-)
-      - [templates](#templates)
-      - [shortcuts](#shortcuts)
-- [Bonus track](#bonus-track)
-- [contributing](#contributing)
+- [Configuration](3-configuration#configuration)
+  * [sources](3-configuration#sources)
+  * [configuration](3-configuration#configuration-1)
+    + [options](3-configuration#options)
+    + [data](3-configuration#data)
+      - [predefined (def)](3-configuration#predefined-def)
+      - [environments (env)](3-configuration#environments-env)
+      - [package.json (pkg)](3-configuration#packagejson-pkg)
+      - [templates](3-configuration#templates)
+      - [shortcuts](3-configuration#shortcuts)
+- [Bonus track](4-bonus)
+- [contributing](5-contributing)
 
 
 [ prev ][ [next](1-why) ]

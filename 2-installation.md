@@ -1,5 +1,7 @@
 # Installation
 
+[ [english] ] [ [spanish](#) ]
+
 ### Requirements
 
 * [Node/npm](https://nodejs.org)
@@ -20,7 +22,7 @@ Para comprobar que fue instalado correctamente, ejecutamos en la consola: `x hel
 
 ### Executable
 
-Como ya te diste cuenta el comando es `x` más los shortcuts configurados en el archivo de [configuración](#configuration).  
+Como ya te diste cuenta el comando es "`x`" más los shortcuts configurados en el archivo de [configuración](3-configuration#configuration).  
 
 Ejemplo: `x shortcut`
 

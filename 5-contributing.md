@@ -1,5 +1,7 @@
 # contributing
 
+[ [english] ] [ [spanish](#) ]
+
 Si queres colaborar con este proyecto, podes hacerlo con:
 * Feedback
 * Reporte de issues

@@ -1,5 +1,7 @@
 # Configuration
 
+[ [english] ] [ [spanish](#) ]
+
 ## sources
 
 Toda la magia se configura desde 3 posibles archivos en formato [json](https://www.json.org). Como se menciono antes **no es necesario un proyecto "node"**, esta tool sirve para **cualquier** tipo de proyecto en el que quieras tener atajos de comandos.

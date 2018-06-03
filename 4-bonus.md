@@ -1,5 +1,7 @@
 # Bonus track
 
+[ [english] ] [ [spanish](#) ]
+
 * Si no se encontró un shortcut y esta configurado ese directorio, mostrara los "shortcuts" disponibles. 
 
 ### Config file sample
