@@ -27,3 +27,5 @@ Ejemplo: `x shortcut`
 ### Notes
 
 Este comando (`x`) es un CLI que se ejecuta en el contexto donde es ejecutado, o sea, que lee los archivos del directorio actual donde se ejecute, por ende si no encuentra el archivo de configuración dará un error (exit code 1).
+
+[ [prev](1-why) ][ [next](3-configuration) ]

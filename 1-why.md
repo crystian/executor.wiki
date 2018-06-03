@@ -47,3 +47,5 @@ Ejemplo rápido:
 Y luego se ejectuaria con: `x runDev` y `x runProd`.
 
 Ahora, imaginemos que todo el equipo de trabajo tiene la misma configuración, comandos rápidos y normalizados, hablaríamos el mismo idioma y podríamos sentirnos como en "casa" frente a otra máquina!
+
+[ [prev](Home) ][ [next](2-installation) ]

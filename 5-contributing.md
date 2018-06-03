@@ -16,3 +16,5 @@ Luego de bajar el repo, instalar "devDependecies".
 `npm run coverage`: Debe ser el 100%, minimo aceptado: 98%.
 
 ![](imgs/coverage.jpg)
+
+[ [prev](4-bonus) ][ next ]

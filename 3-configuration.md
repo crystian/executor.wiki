@@ -218,3 +218,5 @@ Con lo cual, para conformar los shortcuts tenemos 5 fuentes y en este orden:
 Ejemplo: `e mochaShortcut --watch` 
 * En el caso de no encontrar alguna key en las diferentes fuentes, terminara la ejecución con un error (exit code 1).
 * Tener en cuenta el orden, en el cual también se pueden ir sobre-escribiendo las fuentes.
+
+[ [prev](2-installation) ][ [next](4-bonus) ]
