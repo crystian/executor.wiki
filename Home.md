@@ -6,7 +6,7 @@ Continuación del [TL;DR](https://github.com/crystian/executor/blob/master/READM
 
 Esta tool cuenta con deliciosos features el cual nos debería ahorra mucho tipeo (y errores de) que al final del día cuenta, pero la gracia es que se pueda compartir con todo el equipo y en un único lugar: "el repo".
 
-**Notes:** Los ejemplos son con [docker](https://www.docker.com target="_blank"), pero esta tool no es especifica para esto, es mucho mas amplia, es para todo lo que se puede hacer en consola.
+**Notes:** Los ejemplos son con [docker](https://www.docker.com), pero esta tool no es especifica para esto, es mucho mas amplia, es para todo lo que se puede hacer en consola.
 
 ## Concepts
 
@@ -20,7 +20,4 @@ Conceptos que se mencionaran en la documentación:
 * **Template:** Generalmente un texto con partes estáticas y otras dinámicas que se reemplazaran en tiempo de ejecución.
 * **Interpolar:** Reemplazar por valores de variables
 
-
-
-[docker](https://www.docker.com target="_blank"),
-[docker](https://www.docker.com){:target="_blank"},
+[prev][[next](1-why.md)]
