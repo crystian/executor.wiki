@@ -1,5 +1,7 @@
 # eXecutor
 
+[ [english](#) ] [ [spanish](#) ] 
+
 ## Extended version
 
 Continuación del [TL;DR](https://github.com/crystian/executor/blob/master/README.md):
@@ -20,12 +22,10 @@ Conceptos que se mencionaran en la documentación:
 * **Template:** Generalmente un texto con partes estáticas y otras dinámicas que se reemplazaran en tiempo de ejecución.
 * **Interpolar:** Reemplazar por valores de variables
 
-[ prev ][ [next](1-why) ]
-
 ## Table of content
 
-- [Why?](#why-)
-- [Installation](#installation)
+- [Why?](1-why#why)
+- [Installation](2-installation#installation)
 - [Configuration](#configuration)
   * [sources](#sources)
   * [configuration](#configuration)
@@ -38,3 +38,6 @@ Conceptos que se mencionaran en la documentación:
       - [shortcuts](#shortcuts)
 - [Bonus track](#bonus-track)
 - [contributing](#contributing)
+
+
+[ prev ][ [next](1-why) ]

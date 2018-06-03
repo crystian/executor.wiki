@@ -10,7 +10,7 @@ Los archivos son: `package.json`, `executor.json` y `elNombreQueQuieras.json`, l
 
 Clásico archivo de prácticamente cualquier aplicación node e incluso web.
 
-Para utilizar este archivo como fuente, simplemente agregar el atributo: `executor` y dentro la [configuracion](#config) de los shortcuts, ejemplo:
+Para utilizar este archivo como fuente, simplemente agregar el atributo: `executor` y dentro la [configuracion](#configuration-1) de los shortcuts, ejemplo:
 
 ```
 {
@@ -33,15 +33,15 @@ Para utilizar este archivo como fuente, simplemente agregar el atributo: `execut
 
 ### executor.json
 
-Archivo "standalone" con la [configuracion](#config). 
+Archivo "standalone" con la [configuracion](#configuration-1). 
 
 **Notes:** 
 * Puede convivir con `package.json`, ganando desacople, sin necesidad de agregar el atributo `executor` en el `package.json`
-* No se puede cambiar el nombre del archivo ni la ubicación, si se desea esto, es necesario el archivo `package.json` con esta [configuración](#custom-json)
+* No se puede cambiar el nombre del archivo ni la ubicación, si se desea esto, es necesario el archivo `package.json` con esta [configuración](#configuration-1)
 
 ### custom.json
 
-Archivo "standalone" [configurado](#config) desde `package.json` para el caso de que se quiera renombrar el archivo `executor.json` o ubicar en otro directorio, ejemplo:
+Archivo "standalone" [configurado](#configuration-1) desde `package.json` para el caso de que se quiera renombrar el archivo `executor.json` o ubicar en otro directorio, ejemplo:
 
 ```
   "executor": {
