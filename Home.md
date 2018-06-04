@@ -4,23 +4,23 @@
 
 ## Extended version
 
-Continuación del [TL;DR](https://github.com/crystian/executor/blob/master/README.md):
+Continuing with [TL;DR](https://github.com/crystian/executor/blob/master/README.md):
 
-Esta tool cuenta con deliciosos features el cual nos debería ahorra mucho tipeo (y errores de) que al final del día cuenta, pero la gracia es que se pueda compartir con todo el equipo y en un único lugar: "el repo".
+This tool has several beautiful features that should save lots of typing (and typos) what final of the day counts, but the grateful value is you can share it with your team and the same place: "the repo".
 
-**Notes:** Los ejemplos son con [docker](https://www.docker.com), pero esta tool no es especifica para esto, es mucho mas amplia, es para todo lo que se puede hacer en consola.
+**Notes:** The samples that I used were with [docker](https://www.docker.com), but this tool does not especially for this, it is for all you can do on your console.
 
 ## Concepts
 
-Conceptos que se mencionaran en la documentación:
+Concepts that will mention in this documentation:
 
-* **Tool:** Este software/herramienta, puntualmente el comando "`x`".
-* **CWD:** Current Working Directory (directorio actual).
-* **Comando:** Programa ejecutable con posibilidad de enviarle múltiples argumentos.  
-* **Consola:** "Ventana" desde donde se puede ejecutar comandos.
-* **CLI:** [Command line Interface](https://en.wikipedia.org/wiki/Command-line_interface) Ejecutable para trabajar desde la consola, tipeando comandos.
-* **Template:** Generalmente un texto con partes estáticas y otras dinámicas que se reemplazaran en tiempo de ejecución.
-* **Interpolar:** Reemplazar por valores de variables
+* **Tool:** This software, the command "`x`".
+* **CWD:** Current Working Directory.
+* **Comando:** A program that you can send arguments.  
+* **Consola:** "window" where you can run the commands.
+* **CLI:** [Command line Interface](https://en.wikipedia.org/wiki/Command-line_interface) "Runneable" program on the console.
+* **Template:** Generally a text with static and dynamic parts which will be replaced at runtime.
+* **Interpolate:** Process that replace variables for values.
 
 ## Table of content
 
