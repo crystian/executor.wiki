@@ -1,6 +1,6 @@
 # contributing
 
-[ english ] [ [spanish](5-contributing-es) ]
+[ english ![](imgs/en.png) ] [ [spanish ![](imgs/sp.png) ](5-contributing-es) ]
 
 Si queres colaborar con este proyecto, podes hacerlo con:
 * Feedback

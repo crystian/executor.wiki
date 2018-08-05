@@ -1,6 +1,7 @@
 # Why?
 
-[ english ] [ [spanish](1-why-es) ]
+[ english ![](imgs/en.png) ] [ [spanish ![](imgs/sp.png) ](1-why-es) ]
+
 
 ## Typical scenario
 

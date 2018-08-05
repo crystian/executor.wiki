@@ -1,6 +1,6 @@
 # Bonus track
 
-[ english ] [ [spanish](4-bonus-es) ]
+[ english ![](imgs/en.png) ] [ [spanish ![](imgs/sp.png) ](4-bonus-es) ]
 
 * Si no se encontró un shortcut y esta configurado ese directorio, mostrara los "shortcuts" disponibles. 
 

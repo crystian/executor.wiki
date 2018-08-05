@@ -1,6 +1,6 @@
 # eXecutor
 
-[ english ] [ [spanish](Home-es) ] 
+[ english ![](imgs/en.png) ] [ [spanish ![](imgs/sp.png) ](Home-es) ] 
 
 ## Extended version
 

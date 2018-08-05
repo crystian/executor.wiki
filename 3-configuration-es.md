@@ -1,6 +1,6 @@
 # Configuration
 
-[ [english](3-configuration) ] [ spanish ]
+[ [english ![](imgs/en.png)](3-configuration) ] [ spanish ![](imgs/sp.png) ]
 
 ## sources
 

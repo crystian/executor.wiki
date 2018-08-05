@@ -1,6 +1,6 @@
 # Installation
 
-[ [english](2-installation) ] [ spanish ]
+[ [english ![](imgs/en.png)](2-installation) ] [ spanish ![](imgs/sp.png) ]
 
 ### Requirements
 
