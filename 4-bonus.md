@@ -2,11 +2,11 @@
 
 [ english ![](imgs/en.png) ] [ [spanish ![](imgs/sp.png) ](4-bonus-es) ]
 
-* Si no se encontró un shortcut y esta configurado ese directorio, mostrara los "shortcuts" disponibles. 
+* If it does not found a shortcut and it is configured, it will show the available shortcuts. 
 
 ### Config file sample
 
-Este es un caso completo y complejo:
+This is a full and complex case: 
 ```
 {
   "dry": true,

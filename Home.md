@@ -8,7 +8,7 @@ Continuing with [TL;DR](https://github.com/crystian/executor/blob/master/README.
 
 This tool has several beautiful features that should save lots of typing (and typos) what final of the day counts, but the grateful value is you can share it with your team and the same place: "the repo".
 
-**Notes:** The samples that I used were with [docker](https://www.docker.com), but this tool does not especially for this, it is for all you can do on your console.
+**Notes:** The samples that I used were with [docker](https://www.docker.com), but this tool is not only for it, it is for all you can do on your console.
 
 ## Concepts
 
@@ -16,11 +16,11 @@ Concepts that will mention in this documentation:
 
 * **Tool:** This software, the command "`x`".
 * **CWD:** Current Working Directory.
-* **Comando:** A program that you can send arguments.  
-* **Consola:** "window" where you can run the commands.
-* **CLI:** [Command line Interface](https://en.wikipedia.org/wiki/Command-line_interface) "Runneable" program on the console.
-* **Template:** Generally a text with static and dynamic parts which will be replaced at runtime.
-* **Interpolate:** Process that replace variables for values.
+* **Command:** A program that you can send arguments.  
+* **Console:** "window" where you can run the commands.
+* **CLI:** [Command line Interface](https://en.wikipedia.org/wiki/Command-line_interface) "Runnable" program on the console.
+* **Template:** Generally is a text with static and dynamic parts which will be replaced at runtime.
+* **Interpolate**: Process that replace variables for values.
 
 ## Table of content
 

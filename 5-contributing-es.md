@@ -7,6 +7,8 @@ Si queres colaborar con este proyecto, podes hacerlo con:
 * Reporte de issues
 * Desarrollo de features, pull requests **son bienvenidos!**
 
+### Pull requests
+
 Luego de bajar el repo, instalar "devDependecies".
 
 `npm i` or `yarn`

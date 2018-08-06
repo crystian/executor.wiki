@@ -11,7 +11,8 @@
 Lo ideal es instalarlo globalmente, de otra manera deberías ejecutar `node_modules\.bin\x`, lo cual claramente dejaría de ser un atajo.
 
 Instalemos global con npm o yarn:  
-* npm: `npm i -g --engine-strict executor` (`i` === `install`)
+* npm: `npm i -g --engine-strict executor`  
+ (`i` === `install`)
 * yarn: `yarn add global executor`
 
 El ejecutable ("x") deberia quedar en el [path](https://en.wikipedia.org/wiki/PATH_(variable)).
@@ -22,7 +23,7 @@ Para comprobar que fue instalado correctamente, ejecutamos en la consola: `x hel
 
 ### Executable
 
-Como ya te diste cuenta el comando es "`x`" más los shortcuts configurados en el archivo de [configuración](3-configuration#configuration).  
+Como ya te diste cuenta el comando es "`x`" más los shortcuts configurados en el archivo de [configuración](3-configuration-es#configuration).  
 
 Ejemplo: `x shortcut`
 

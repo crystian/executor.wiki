@@ -39,7 +39,6 @@ Archivo "standalone" con la [configuracion](#configuration-1).
 
 **Notes:** 
 * Puede convivir con `package.json`, ganando desacople, sin necesidad de agregar el atributo `executor` en el `package.json`
-* No se puede cambiar el nombre del archivo ni la ubicación, si se desea esto, es necesario el archivo `package.json` con esta [configuración](#configuration-1)
 
 ### custom.json
 
@@ -63,7 +62,7 @@ Comencemos a ver como se configura esta tool y que opciones tiene repartidas en 
 Opciones de configuración al momento de ejecutar el CLI
 
 * `dry`: _boolean_ = `false`  
-Permite ejecutar esta tool pero no ejecuta el comando, útil para "debuguear" y armar nuevos comandos.
+Permite ejecutar esta tool pero no ejecuta el comando, útil para "debuguear" y armar nuevos shortcuts.
 * `showTime`: _boolean_ = `true`  
 Muestra el tiempo total de ejecución al final del mismo.
 * `showCommand`: _boolean_ = `true`  
@@ -102,11 +101,11 @@ Ejemplo: `echo this is the path: ${env.path}`
 
 #### package.json (pkg)
 
-Se lee el archivo `package.json` (si es que existe en el directorio actual) pudiendo acceder a su configuración mediante el objeto `pkg`, ejemplo:
+Se lee el archivo `package.json` (si es que existe en el directorio actual) pudiendo acceder a su configuración mediante el objeto `pkg`:
 
 Ejemplo: `echo current version: ${pkg.version}`
 
-O los `scripts` pueden ser fuente para los shortcuts!:
+**O los `scripts` pueden ser fuente para los shortcuts!:**
 
 ```
 {
@@ -117,15 +116,17 @@ O los `scripts` pueden ser fuente para los shortcuts!:
   },
   "executor": {
     "shortcuts": {
-      "bp": "${pkg.scripts.build} --prod"
+      "bp": "${pkg.scripts.build} --prod --output-path build/${pkg.version}"
     }
   }
 }
 ``` 
 
+Esto deberia invocar al cli de angular y setear al modo de build para produccion, y por otro lado generaria un folder con la version seteada en el `package.json`!
+
 #### templates
 
-Son los `string`s que pueden servir para armar varios shortcuts, con la consiguiente reutilización y fácil mantenimiento.
+Son los `string`s que pueden servir para armar varios commandos, con la consiguiente reutilización y fácil mantenimiento.
 
 ##### use  
 Ejemplo:
@@ -197,9 +198,9 @@ Los shortcuts listos para ejecutar serian:
 ```
 
 En este ejemplo podemos ver tres casos:  
-* Ejecución con 1 solo argumento  
-* Ejecución con 2 argumentos  
-* Ejecución con 1 solo argumento, pero internamente lo armo con el operador de '`.`' como si fuese un template.
+* Ejecución con 1 solo argumento (`x changeDir`) 
+* Ejecución con 2 argumentos (`x dir change`)  
+* Ejecución con 1 solo argumento, pero internamente lo armo con el operador de '`.`' como si fuese un template. (`x showCommandChangeDir`)
 
 Como podemos ver queda a nuestro exclusivo criterio como queremos formarlo, la flexibilidad está dada.
 

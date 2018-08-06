@@ -4,15 +4,15 @@
 
 ## sources
 
-Toda la magia se configura desde 3 posibles archivos en formato [json](https://www.json.org). Como se menciono antes **no es necesario un proyecto "node"**, esta tool sirve para **cualquier** tipo de proyecto en el que quieras tener atajos de comandos.
+The magic can be configured from 3 different sources in [json](https://www.json.org) format. That it was mentioned before **a node project does not need it**, this tool is useful for **whatever** kind of project where you want/need shortcuts.
 
-Los archivos son: `package.json`, `executor.json` y `elNombreQueQuieras.json`, la configuracion puede estar en cualquiera de los tres y es idéntica en cada caso.
+The files are: `package.json`, `executor.json` and `whateverName.json`, the configuration can be on some of three files, and is equal for each case.
 
 ### package.json
 
-Clásico archivo de prácticamente cualquier aplicación node e incluso web.
+Classic file for whatever node application or even on a web application.
 
-Para utilizar este archivo como fuente, simplemente agregar el atributo: `executor` y dentro la [configuracion](#configuration-1) de los shortcuts, ejemplo:
+To use this file as a source, only you need to put an attribute: `executor` and inside the "shortcuts" [configuration](#configuration-1) , sample:
 
 ```
 {
@@ -35,15 +35,14 @@ Para utilizar este archivo como fuente, simplemente agregar el atributo: `execut
 
 ### executor.json
 
-Archivo "standalone" con la [configuracion](#configuration-1). 
+Standalone file with the [configuration](#configuration-1). 
 
 **Notes:** 
-* Puede convivir con `package.json`, ganando desacople, sin necesidad de agregar el atributo `executor` en el `package.json`
-* No se puede cambiar el nombre del archivo ni la ubicación, si se desea esto, es necesario el archivo `package.json` con esta [configuración](#configuration-1)
+* Can coexist with `package.json`, winning uncouple, without adding the attribute `executor` on your `package.json`
 
 ### custom.json
 
-Archivo "standalone" [configurado](#configuration-1) desde `package.json` para el caso de que se quiera renombrar el archivo `executor.json` o ubicar en otro directorio, ejemplo:
+Standalone file [configured](#configuration-1) on `package.json` if you want to change de name or location of your `executor.json`, sample:
 
 ```
   "executor": {
@@ -52,61 +51,60 @@ Archivo "standalone" [configurado](#configuration-1) desde `package.json` para e
 ```
 
 **Notes:**
-* Si se configura este archivo, se omitirá la lectura de `executor.json` aunque este exista en la mismo directorio.
+* If you configured this file, it should ignore the `executor.json` even if it exists on the same folder.
 
 ## configuration
 
-Comencemos a ver como se configura esta tool y que opciones tiene repartidas en dos conceptos: `options` y `data` veamos cada uno.
+Let us go to see how you can configure this tool and what options are on each central concepts: `options` and `data`.
 
 ### options
 
-Opciones de configuración al momento de ejecutar el CLI
+Options of configuration to run it from the command line.
 
 * `dry`: _boolean_ = `false`  
-Permite ejecutar esta tool pero no ejecuta el comando, útil para "debuguear" y armar nuevos comandos.
+It allows you to run the CLI without run the command; it is so useful to debug and build new shortcuts.
 * `showTime`: _boolean_ = `true`  
-Muestra el tiempo total de ejecución al final del mismo.
+Shows the total time of the shortcut ran. 
 * `showCommand`: _boolean_ = `true`  
-Muestra el comando a ejecutar.    
-**Nota:** Si `dry` esta activo, se mostrará el comando sin importar el estado de `showCommand`.
+It shows the final command.    
+**Note:** If `dry` is active, it shows the command without matter about this option.
 * `useColors`: _boolean_ = `true`  
-La salida de la consola se mostrará con colores, si interfiere con los colores de tu consola, podes cancelarlo con `false`
-* `colors`: {`primary`, `secondary`, `alert`}  
-Se pueden personalizar estos colores, utilizar esta [tabla](https://stackoverflow.com/questions/9781218/how-to-change-node-jss-console-font-color).
+The output of the console will show with colours, but it can give some troubles on your console, you can deactivate it.
+* `colors`: {`primary`, `secondary`, `alert`}
+You can configure the colours using this [table code](https://stackoverflow.com/questions/9781218/how-to-change-node-jss-console-font-color).
 
 ### data
 
-La "data" es el contenido que luego se formateara/convertirá en un string simple para la consola.
+The "data" is the content that became a simple string or command to use on the console.
 
-Se interpola la "data" con el delimitador: '`${ }`', esto permite armar `string`s en formato de template, donde habrá placeholders (marcas) que serán reemplazados por el valor de la variable dentro del delimitador.  
+It will interpolate (interchange) the data with the delimiter: '`${ }`', this allows us to build templates, replacing placeholders by values.  
 
-Como fuente de "data" tenemos a estas 5 posibilidades: `def`, `env`, `pkg`, `templates`, `shortcuts`.    
+We have 5 sources: `def`, `env`, `pkg`, `templates`, `shortcuts`.    
 
-**Notes:**  
-* No se interpola utilizando el feature de ECMAScript, se realiza un replace.  
-* El orden es importante, los templates deben definirse antes de utilizarse. 
+**Notes:**
+* It does not use the feature of ECMAScript, it is a simple replace function. 
+* The order is important! you need to define the data/template before using it on another template. 
 
-Veamos cada fuente de "data":
+Let us see each source:
 
 #### predefined (def)
 
-Tenemos algunos valores predefinidos (read-only) para poder usar en los templates, por el momento solo existe el `cwd`, luego la lista irá creciendo "on demand".  
-Ejemplo: `echo este es el directorio actual: ${def.cwd}`
+We have some predefined values (read-only) that we can use for the templates, to the moment exist `cwd`, after the list will be increased "on demand".  
+Sample: `echo this is your current folder: ${def.cwd}`
 
-* `cwd`: directorio actual sin importar el sistema operativo ("/" or "\", problema del pasado).
+* `cwd`: Current folder without taking care of the operating system ("/" or "\", past problem).
 
 #### environments (env)
 
-Variables del ambiente. Simplemente utilizar el objeto `env` y luego el nombre de la variable.  
-Ejemplo: `echo this is the path: ${env.path}`  
+Environment variables, use this object to get the value from your operating system.  
+Sample: `echo this is your path variable: ${env.path}`  
 
 #### package.json (pkg)
 
-Se lee el archivo `package.json` (si es que existe en el directorio actual) pudiendo acceder a su configuración mediante el objeto `pkg`, ejemplo:
+It read the `package.json` file if it exists on the same folder, and you can access to the configuration in an easy way using the object `pkg`
+Sample: `echo current version of your package.json: ${pkg.version}`
 
-Ejemplo: `echo current version: ${pkg.version}`
-
-O los `scripts` pueden ser fuente para los shortcuts!:
+**Or the `scripts` can be your sources for your shortcuts!:**
 
 ```
 {
@@ -117,18 +115,20 @@ O los `scripts` pueden ser fuente para los shortcuts!:
   },
   "executor": {
     "shortcuts": {
-      "bp": "${pkg.scripts.build} --prod"
+      "bp": "${pkg.scripts.build} --prod --output-path build/${pkg.version}"
     }
   }
 }
-``` 
+```
+
+It should invoke an angular CLI and set the "production" mode, and it will create a folder with the number version set on `package.json`! 
 
 #### templates
 
-Son los `string`s que pueden servir para armar varios shortcuts, con la consiguiente reutilización y fácil mantenimiento.
+There are the `string`s that you can use to build your commands, with the possibility to reuse them easily with less maintenance.
 
 ##### use  
-Ejemplo:
+Sample:
 
 ```
 templates: {
@@ -136,14 +136,14 @@ templates: {
   "variable2": "${variable1} bar" 
 }
 ```
-El resultado de `variable2` sera: `foo bar`
+The result on `variable2` will be: `foo bar`
 
 ##### features
 
-* Se pueden hacer templates con templates anidados.  
-Ejemplo: `templates: {templateUnion: "${template1} and ${template2}"}`
-* Se pueden crear sub-objetos para tenerlo mejor organizado  
-Ejemplo: 
+* It supports templates of templates.
+Sample: `templates: {templateUnion: "${template1} and ${template2}"}`
+* It support nested template if you want to keep it organized.  
+Sample: 
 
 ```
 "templates": {
@@ -155,18 +155,18 @@ Ejemplo:
   }
 }
 ```
-* Se puede acceder a sub-objetos utilizando el operador: '`.`'  
-Ejemplo: `Imagen: ${imageName.prod}`, resultado: `myProject-prod`
-* Soporta infinito número de sub-objetos
+* You can access to the sub-objects with the dot operator: '`.`'  
+Sample: `Image: ${imageName.prod}`, the result is: `myProject-prod`
+* It supports infinite levels of nested objects.
 
 #### shortcuts
 
-Llegamos a los famosos "shortcuts", se interpola de la misma manera que los templates, con lo cual hereda sus features, y agrega:
+Finally, we reach the famous "shortcuts", it will be interpolated the same way that templates, that inherits the same features and add:
 
-* Podemos utilizar otros shortcuts como templates.
-* Cada sub-objeto no solo sirve como separador como en el caso de templates, sino que también es un separador de argumentos.  
+* We can use other shortcuts as templates.
+* Each sub-object is for separate arguments.  
 
-Ejemplo _(disculpas por lo burdo, es para que se entienda)_: 
+Sample _(Sorry for the simple sample, but the idea is to get knowledge about it)_: 
 
 ```
 "templates": {
@@ -176,17 +176,17 @@ Ejemplo _(disculpas por lo burdo, es para que se entienda)_:
   }
 },
 "shortcuts": {
-  changeDir: "cd ${imageName.prod}", // unico argumento
-  removeDir: "rm ${imageName.prod}", // unico argumento
-  dir: {                             // primer argumento
-    change: "cd ${imageName.prod}",  // segundo argumento
-    remove: "rm ${imageName.prod}"   // segundo argumento 
+  changeDir: "cd ${imageName.prod}", // only argument
+  removeDir: "rm ${imageName.prod}", // only argument
+  dir: {                             // first argument
+    change: "cd ${imageName.prod}",  // second argument
+    remove: "rm ${imageName.prod}"   // second argument 
   },
-  showCommandChangeDir: "echo ${dir.change}" // único argumento, y utilizaría el "." como un template 
+  showCommandChangeDir: "echo ${dir.change}" // only argument, it will use "." like template. 
 }
 ```
 
-Los shortcuts listos para ejecutar serian:
+The shortcuts ready to use should be:
 
 ```
 > x changeDir
@@ -196,18 +196,18 @@ Los shortcuts listos para ejecutar serian:
 > x showCommandChangeDir
 ```
 
-En este ejemplo podemos ver tres casos:  
-* Ejecución con 1 solo argumento  
-* Ejecución con 2 argumentos  
-* Ejecución con 1 solo argumento, pero internamente lo armo con el operador de '`.`' como si fuese un template.
+With this sample we can see three cases:
+* Run with one argument (`x changeDir`)  
+* Run with two arguments (`x dir change`)  
+* Run with one argument, but internally it uses a shortcut as a template with the operator '`.`'. (`x showCommandChangeDir`)
 
-Como podemos ver queda a nuestro exclusivo criterio como queremos formarlo, la flexibilidad está dada.
+As we can see, we can do the different way. The flexibility is here!
 
-**Tip:** En mi caso particular, prefiero: "sujeto + verbo" en 2 argumentos. Si bien no es gramaticalmente correcto, me es más útil para alternar comandos ya que muchas veces lo que más me cambia son los verbos entre comandos (generalizando obviamente). Como el caso de `e dir change`
+**Tip:** In my case, I prefer the format: "subject + verb" with two arguments, I know, it is not grammatically right, but it is more useful to interchange the verb, because I usually change the verb more than the subject, like `e dir change`.
 
 ### Summary
 
-Con lo cual, para conformar los shortcuts tenemos 5 fuentes y en este orden:
+With these, we have this five sources to build our shortcuts (in this order):
 
 1) `env`
 2) `def`
@@ -215,10 +215,10 @@ Con lo cual, para conformar los shortcuts tenemos 5 fuentes y en este orden:
 4) `templates`
 5) `shortcuts`
 
-**Notes:**   
-* Los parámetros siguientes al último argumento se enviaran al shortcut tal cual fueron enviados.  
-Ejemplo: `e mochaShortcut --watch` 
-* En el caso de no encontrar alguna key en las diferentes fuentes, terminara la ejecución con un error (exit code 1).
-* Tener en cuenta el orden, en el cual también se pueden ir sobre-escribiendo las fuentes.
+**Notes:**
+* The params after the last argument to get the shortcut will be sent to the command  
+Sample: `e mochaShortcut --watch`, `watch` will be sent to the command 
+* In the case does not find a shortcut, it will show the keys and will return an error (exit code 1).
+* Remember the order is essential even each source.
 
 [ [prev](2-installation) ][ [next](4-bonus) ]

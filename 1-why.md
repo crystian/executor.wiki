@@ -7,37 +7,37 @@
 
 ### Problem
 
-Vamos a los bifes con un **ejemplo** rápido así se entiende mejor el concepto:
+Let's go to do this!
 
-Simulemos que ejecutamos estos comandos constantemente:
+We are simulating that we repeatedly write these commands: 
+
 ```
 docker run --rm -it --name myProject-dev myProject-dev sh
 ...
 docker run --rm -it --name myProject-prod myProject-prod sh
 ```
-Se pone más divertido con los mapeos:
+It will get more fun with the mapping:
 ```
 docker run --rm -it -p 4200:4200 -p 49153:49153 -v /choclo:... --name myProject-dev myProject-dev sh
 ... 
 docker run --rm -it -p 4200:4200 -p 49153:49153 -v /choclo:... --name myProject-prod myProject-prod sh  
 ```
 
-Para esto llegó `scripts` de [npm](https://docs.npmjs.com/misc/scripts) en el `package.json`! Nos debería quedar algo asi:
+For this, come to us `scripts` [npm](https://docs.npmjs.com/misc/scripts) in the `package.json`! It should be something link this:
 
 ```
 "runDev": "docker run --rm -it -p 4200:4200 -v /choclo:... --name myProject-dev myProject sh",
 "runProd": "docker run --rm -it -p 4200:4200 -v /choclo:... --name myProject-dev myProject sh",
 ```
-Para luego ejecutar: `npm run runDev` y `npm run runProd`.
+After that: `npm run runDev` and `npm run runProd`.
  
-Pero como vemos, hay "código" repetido, y si multiplicamos por variables, podrían ser muchas líneas con pequeñas diferencias y si cambiamos algo en alguna de ellas potencialmente tenes que replicarlo en el resto, y como buenos programadores que somos evitamos el duplicado (no?).
+As we can see, there are "code" repeated, and if we multiply for each variable/environment, it can be lots of scripts with little differences, and so difficult to maintain. And we are so good developers and don't like to duplicate code (aren't you?) 
 
 ### Solution
 
+We need to be more flexible and dynamic that allows us to scale more naturally. The approach chosen for this tool is templating.
 
-Necesitamos algo más flexible y dinámico que permita escalar mejor. El _approach_ elegido para solucionar esto en esta tool es el de "template".   
-
-Ejemplo rápido:
+Quickly sample:
 
 ```
 "project"="myProject"
@@ -47,8 +47,8 @@ Ejemplo rápido:
 "runDev" =${dockerRun} ${devName} ${devName} sh
 "runProd"=${dockerRun} ${prodName} ${prodName} sh
 ```
-Y luego se ejectuaria con: `x runDev` y `x runProd`.
+And it will run with: `x runDev` and `x runProd`.
 
-Ahora, imaginemos que todo el equipo de trabajo tiene la misma configuración, comandos rápidos y normalizados, hablaríamos el mismo idioma y podríamos sentirnos como en "casa" frente a otra máquina!
+Let us imagine that our team have the same configuration, quickly commands and standards, we will talk with the same language and we can feel like our home in front of other pc!
 
 [ [prev](Home) ][ [next](2-installation) ]

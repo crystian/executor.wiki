@@ -8,26 +8,27 @@
 
 ### Global
 
-Lo ideal es instalarlo globalmente, de otra manera deberías ejecutar `node_modules\.bin\x`, lo cual claramente dejaría de ser un atajo.
+The idea is installing it globally because you need to run it from `node_modules\.bin\x` that it will not be a shortcut.
 
-Instalemos global con npm o yarn:  
-* npm: `npm i -g --engine-strict executor` (`i` === `install`)
+Installing globally with npm or yarn:
+* npm: `npm i -g --engine-strict executor`  
+ (`i` === `install`)
 * yarn: `yarn add global executor`
 
-El ejecutable ("x") deberia quedar en el [path](https://en.wikipedia.org/wiki/PATH_(variable)).
+The executable ("x") should be exist on the [path](https://en.wikipedia.org/wiki/PATH_(variable)).
 
-Para comprobar que fue instalado correctamente, ejecutamos en la consola: `x hello`, sin importar donde estas parado, debería devolver un mensaje como el siguiente:
+To test if it was installed, run on your console: `x hello`, without matter where you are, it should be a message like this:
 
 ![](imgs/hello-world.jpg)
 
 ### Executable
 
-Como ya te diste cuenta el comando es "`x`" más los shortcuts configurados en el archivo de [configuración](3-configuration#configuration).  
+As you can see, the command is "`x`" and the shortcuts that are configured on the [configuration](3-configuration#configuration) file.  
 
-Ejemplo: `x shortcut`
+Example: `x shortcut`
 
 ### Notes
 
-Este comando ("x") es un CLI que se ejecuta en el contexto donde es ejecutado, o sea, que lee los archivos del directorio actual donde se ejecute, por ende si no encuentra el archivo de configuración dará un error (exit code 1).
+This command ("`x`") is a CLI that run on the same context that it was called, so, it reads the files on the current folder where you run your commands. If there is not a configuration file, it will give you an error (exit code 1).
 
 [ [prev](1-why) ][ [next](3-configuration) ]
