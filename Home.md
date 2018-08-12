@@ -6,13 +6,13 @@
 
 Continuing with [TL;DR](https://github.com/crystian/executor/blob/master/README.md):
 
-This tool has several beautiful features that should save lots of typing (and typos) what final of the day counts, but the grateful value is you can share it with your team and the same place: "the repo".
+This tool has several beautiful features that should save lots of typing (and typos) what really matters by the end of the day, but the greatest value is you can share it with your team and the same place: "the repo".
 
 **Notes:** The samples that I used were with [docker](https://www.docker.com), but this tool is not only for it, it is for all you can do on your console.
 
 ## Concepts
 
-Concepts that will mention in this documentation:
+Concepts that will be mentioned in this documentation:
 
 * **Tool:** This software, the command "`x`".
 * **CWD:** Current Working Directory.
