@@ -37,7 +37,7 @@ As we can see, there are "code" repeated, and if we multiply for each variable/e
 
 We need to be more flexible and dynamic that allows us to scale more naturally. The approach chosen for this tool is templating.
 
-Quickly sample:
+Quick sample:
 
 ```
 "project"="myProject"
@@ -49,6 +49,6 @@ Quickly sample:
 ```
 And it will run with: `x runDev` and `x runProd`.
 
-Let us imagine that our team have the same configuration, quickly commands and standards, we will talk with the same language and we can feel like our home in front of other pc!
+Let us imagine that our team have the same configuration, quickly commands and standards, we will talk with the same language and we can feel as a home in front of other pc!
 
 [ [prev](Home) ][ [next](2-installation) ]
